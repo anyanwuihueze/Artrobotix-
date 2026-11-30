@@ -842,55 +842,53 @@ export default function PublicWebsite({
           </div>
         </div>
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="border-t border-neutral-200 mt-16 pt-12">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-              <div className="lg:col-span-4">
-                <div className="aspect-square border border-neutral-200 overflow-hidden bg-neutral-100">
-                  <img
-                    src="/assets/oghenekome_okah.png"
-                    alt="Oghenekome Omohefe Okah"
-                    className="w-full h-full object-contain"
-                    loading="lazy"
-                  />
-                </div>
+        <div className="bg-[#111111] text-white py-16 lg:py-20">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="max-w-4xl">
+              <p className="text-xs font-semibold tracking-widest text-[#F9501E] mb-4">
+                ARTDROBOTIX INSTITUTE / OUR PHILOSOPHY
+              </p>
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight tracking-tight">
+                FROM IDEAS TO REAL-WORLD TECHNOLOGY
+              </h2>
+              <p className="text-base sm:text-lg text-neutral-300 mt-4">
+                Practical learning. Real applications. Independent creators.
+              </p>
+              <div className="w-14 h-1 bg-[#F9501E] mt-7" />
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6 mt-12">
+              <div className="bg-white text-[#111111] border border-neutral-200 p-6 sm:p-8">
+                <p className="text-3xl font-bold text-[#F9501E] mb-7">01</p>
+                <h3 className="text-lg font-bold mb-3">BUILD ANYWHERE</h3>
+                <p className="text-sm font-semibold text-neutral-700 mb-3">
+                  Phone or laptop.
+                </p>
+                <p className="text-sm text-neutral-600 leading-relaxed">
+                  Technology should be accessible wherever creativity begins.
+                </p>
               </div>
-              <div className="lg:col-span-8 space-y-5">
-                <div>
-                  <p className="text-xs font-semibold text-[#F9501E] mb-1">
-                    EXECUTIVE &amp; CREATIVE LEADERSHIP
-                  </p>
-                  <h2 className="text-2xl sm:text-3xl font-bold text-[#111111]">
-                    Oghenekome Omohefe Okah
-                  </h2>
-                  <p className="text-sm font-medium text-neutral-600 mt-1">
-                    Chief Executive Officer, ARTDROBOTIX | Creative Director, ARTDROBOTIX Institute
-                  </p>
-                </div>
-                <div className="text-neutral-700 leading-relaxed space-y-4 max-w-2xl">
-                  <p>
-                    Oghenekome Omohefe Okah is a Nigerian robotics innovator, professional drone pilot, and the Chief Executive Officer of ARTDROBOTIX. He also serves as Creative Director at the ARTDROBOTIX Institute, where he trains young engineers, pilots, and creators for careers in robotics and technology.
-                  </p>
-                  <p>
-                    With over 7,500 logged flight hours, Okah is among the most experienced commercial drone pilots in Africa. His expertise spans aerial surveillance, security operations, mapping, inspection, and cinematic production for major events and productions.
-                  </p>
-                  <p>
-                    He is the inventor of Oke 8 and Ena 1, two Nigerian-built security robots designed to combat insecurity through autonomous patrol, real-time surveillance, threat detection, and rapid response.
-                  </p>
-                  <p>
-                    Through ARTDROBOTIX, Okah is building safer communities, developing local talent, and proving that world-class robotics innovation can be designed, built, and deployed from Nigeria to the world. His work bridges creativity, engineering, and national security, inspiring a new generation of African innovators daily to build boldly.
-                  </p>
-                </div>
-                <div className="grid grid-cols-2 gap-4 pt-2 text-sm">
-                  <div className="border border-neutral-200 p-3.5">
-                    <div className="font-semibold text-[#111111]">7,500+ Flight Hours</div>
-                    <div className="text-xs text-neutral-500 mt-0.5">Commercial drone operations</div>
-                  </div>
-                  <div className="border border-neutral-200 p-3.5">
-                    <div className="font-semibold text-[#111111]">Oke 8 &amp; Ena 1</div>
-                    <div className="text-xs text-neutral-500 mt-0.5">Nigerian-built security robots</div>
-                  </div>
-                </div>
+
+              <div className="bg-white text-[#111111] border border-neutral-200 p-6 sm:p-8">
+                <p className="text-3xl font-bold text-[#F9501E] mb-7">02</p>
+                <h3 className="text-lg font-bold mb-3">BUILD FOR REAL</h3>
+                <p className="text-sm font-semibold text-neutral-700 mb-3">
+                  Working apps and systems.
+                </p>
+                <p className="text-sm text-neutral-600 leading-relaxed">
+                  Move beyond theory and create solutions that actually work.
+                </p>
+              </div>
+
+              <div className="bg-white text-[#111111] border border-neutral-200 p-6 sm:p-8">
+                <p className="text-3xl font-bold text-[#F9501E] mb-7">03</p>
+                <h3 className="text-lg font-bold mb-3">LAUNCH CONFIDENTLY</h3>
+                <p className="text-sm font-semibold text-neutral-700 mb-3">
+                  Deploy your own product.
+                </p>
+                <p className="text-sm text-neutral-600 leading-relaxed">
+                  Take your creation from development to the real world.
+                </p>
               </div>
             </div>
           </div>
@@ -1029,10 +1027,10 @@ export default function PublicWebsite({
                 ADMISSIONS &amp; WHATSAPP DESK
               </div>
               <div className="text-xl font-bold font-mono tabular-nums text-white">
-                {settings?.whatsappNumbers || '0706 812 4439 | 0911 427 6223'}
+                {settings?.whatsappNumbers || '+234 708 856 4317'}
               </div>
               <p className="text-sm text-neutral-400 mt-2">
-                {settings?.supportEmail || 'admissions@artdrobotix.edu.ng'}
+                {settings?.supportEmail || 'artdrobotix.tech@gmail.com'}
               </p>
             </div>
 

@@ -74,8 +74,8 @@ async function drawBrandedHeader(
   doc.setFontSize(8);
   doc.setTextColor(90, 90, 90);
   doc.text(
-    `${settings?.supportEmail || 'admissions@artdrobotix.edu.ng'}  |  ${
-      settings?.whatsappNumbers || '0706 812 4439 | 0911 427 6223'
+    `${settings?.supportEmail || 'artdrobotix.tech@gmail.com'}  |  ${
+      settings?.whatsappNumbers || '+234 708 856 4317'
     }`,
     textX,
     30

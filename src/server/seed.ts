@@ -636,8 +636,8 @@ export async function ensureInitialSeed(): Promise<void> {
           descriptor: 'SCHOOL OF ART, SCIENCE & TECHNOLOGY',
           tagline:
             'BUILD THE FUTURE. LEARN THE TECHNOLOGY. CREATE REAL-WORLD SOLUTIONS.',
-          supportEmail: 'admissions@artdrobotix.edu.ng',
-          whatsappNumbers: '0706 812 4439 | 0911 427 6223',
+          supportEmail: 'artdrobotix.tech@gmail.com',
+          whatsappNumbers: '+234 708 856 4317',
           address: 'Lagos, Nigeria — In-Person Studio & Live Online Campus',
           currency: 'NGN',
           bankName: 'Providus Bank (Configure Institutional Account)',
@@ -675,7 +675,7 @@ export async function ensureInitialSeed(): Promise<void> {
               'Weekly Practical Build Briefs & Deployment Checklists',
             ],
             communicationChannels:
-              'Primary updates are delivered inside the Artdrobotix Student Portal and via official Institute email/WhatsApp channels (0706 812 4439 | 0911 427 6223).',
+              'Primary updates are delivered inside the Artdrobotix Student Portal and via official Institute email/WhatsApp channels (+234 708 856 4317).',
             assignmentExpectations:
               'Every module includes practical implementation tasks outside live sessions. Students must submit working links or repositories before deadlines to qualify for certification.',
             trainingPolicies:
